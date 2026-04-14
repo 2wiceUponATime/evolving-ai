@@ -1,0 +1,6 @@
+services:
+  main:
+    build: .
+    volumes:
+      - ./data/functions:/root/agent/functions
+      - ./data/data:/root/agent/data
